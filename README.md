@@ -1,6 +1,6 @@
-# SafeScript
+# SnippetManager
 
-A clean, fast code snippet manager for Linux built with Qt6.
+A clean, fast code snippet manager for Linux built with Qt6. Hard fork of [SafeScript](https://github.com/BrainScanMedia/SafeScript).
 
 ![SafeScript Light Mode](screenshot-light.png)
 ![SafeScript Dark Mode](screenshot-dark.png)
@@ -13,21 +13,16 @@ A clean, fast code snippet manager for Linux built with Qt6.
 - Search snippets instantly
 - Data stored locally in SQLite
 
-## Installation
+## Usage
 
-<a href='https://flathub.org/en/apps/com.brainscanmedia.SafeScript'><img width='200' alt='Download on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.png'/></a>
+Requires Qt6 with Widgets and SQL modules
 
-### Flatpak (recommended)
 ```bash
-flatpak install flathub com.brainscanmedia.SafeScript
-```
-
-### Build from source
-
-Requires Qt6 with Widgets and SQL modules.
-```bash
-git clone https://github.com/BrainScanMedia/SafeScript.git
-cd SafeScript
+git clone git@github.com:hyperupcall-scripts/SnippetManager
+cd SnippetManager
+# Unsure which exact ones are needed, but this works.
+sudo apt install build-essential cmake qt6-base-dev qt6-base-dev-tools libqt6sql6 libqt6sql6-sqlite
+sudo apt install qt6-tools-dev qt6-tools-dev-tools qtcreator
 qmake6 SafeScript.pro
 make
 sudo make install
